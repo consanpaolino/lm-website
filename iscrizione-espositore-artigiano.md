@@ -1,6 +1,6 @@
 ---
 layout: default
-published: false
+published: true
 ---
 
 # Partecipa-a-Lucca-Medievale-come-Espositore-/-Artigiano
