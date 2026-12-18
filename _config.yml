@@ -4,18 +4,16 @@ description: |
   Festa medievale con il villaggio degli artigiani, spettacoli di strada, torneo dei balestrieri e scontri fra uomini d'arme
 baseurl: ""
 url: "https://luccamedievale.it"
-logo: /assets/images/lucca-medievale-logo.jpg
+logo: /assets/images/lm-logo.webp
 lang: it_IT
 google_analytics: UA-107557-21
 social:
   name: Lucca Medievale
   links:
-    - https://twitter.com/consanpaolino
     - https://www.facebook.com/consanpaolino/
     - https://www.facebook.com/luccamedievale/
     - https://www.instagram.com/consanpaolino/
-    - https://plus.google.com/+ConsanpaolinoOrg
-    - https://t.me/consanpaolino
+    - https://www.instagram.com/luccamedievale/
 credits: |
   Associazione Contrade San Paolino<br/>
   Casermetta San Paolino, Viale delle Mura Urbane<br/>
